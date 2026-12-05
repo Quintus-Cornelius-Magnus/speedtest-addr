@@ -9,10 +9,10 @@ am5.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net
 ams-speedtest.isp.htb.systems
 ams.speedtest.clouvider.net
 ams.speedtest.clouvider.net.prod.hosts.ooklaserver.net
+ams.speedtest.flavius.cloud
+ams.speedtest.flavius.cloud.prod.hosts.ooklaserver.net
 ams.speedtest.rustbanned.net
 ams.speedtest.serverside.com
-ams.speedtest.warian.net
-ams.speedtest.warian.net.prod.hosts.ooklaserver.net
 armageddon.uvensys.de
 asbn-speedtest.northstate.net
 asbn-speedtest.northstate.net.prod.hosts.ooklaserver.net
@@ -828,6 +828,8 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
+speedtest.thn.uk.syntura.io
+speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
