@@ -228,6 +228,8 @@ ny2.speedtest.gslnetworks.com
 ny2.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net
 nyc.speedtest.clouvider.net
 nyc.speedtest.clouvider.net.prod.hosts.ooklaserver.net
+nyc.speedtest.flavius.cloud
+nyc.speedtest.flavius.cloud.prod.hosts.ooklaserver.net
 nyc1-speedtest.webnx.com
 nycny-speedtest-ookla-01.st.charter.com
 oak-speedtest.otelco.com
@@ -334,8 +336,6 @@ ptldme-speedtest-ookla-01.st.charter.com
 ptldor-speedtest-ookla-01.st.charter.com
 purtel70.purtel.com
 purtel70.purtel.com.prod.hosts.ooklaserver.net
-qoeookla-brca-01.sys.comcast.net
-qoeookla-brca-01.sys.comcast.net.prod.hosts.ooklaserver.net
 qoeookla-dnvr-01.sys.comcast.net
 qoeookla-dnvr-01.sys.comcast.net.prod.hosts.ooklaserver.net
 qoeookla-mimi-01.sys.comcast.net
@@ -521,8 +521,6 @@ speedtest-london.its-tg.net
 speedtest-london.its-tg.net.prod.hosts.ooklaserver.net
 speedtest-mci-01.pdx.net.uk
 speedtest-mci-01.pdx.net.uk.prod.hosts.ooklaserver.net
-speedtest-net-fra.dispaisy.systems
-speedtest-net-fra.dispaisy.systems.prod.hosts.ooklaserver.net
 speedtest-net.mk.de
 speedtest-nl.cloudlease.co.il
 speedtest-nl.cloudlease.co.il.prod.hosts.ooklaserver.net
@@ -555,8 +553,6 @@ speedtest-server-lax.starry.com
 speedtest-server-lax.starry.com.prod.hosts.ooklaserver.net
 speedtest-server-nyc.starry.com
 speedtest-server-nyc.starry.com.prod.hosts.ooklaserver.net
-speedtest-server.starry.com
-speedtest-server.starry.com.prod.hosts.ooklaserver.net
 speedtest-sg.cbn.id
 speedtest-sg.iconpln.net.id
 speedtest-sg.iconpln.net.id.prod.hosts.ooklaserver.net
@@ -605,6 +601,8 @@ speedtest.ams14.usenet.farm.prod.hosts.ooklaserver.net
 speedtest.aquiss.net
 speedtest.archtopfiber.com
 speedtest.archtopfiber.com.prod.hosts.ooklaserver.net
+speedtest.as212683.net
+speedtest.as212683.net.prod.hosts.ooklaserver.net
 speedtest.as215296.net
 speedtest.as215296.net.prod.hosts.ooklaserver.net
 speedtest.as26370.net
@@ -686,8 +684,6 @@ speedtest.frantic.link.prod.hosts.ooklaserver.net
 speedtest.gilarivertel.com
 speedtest.global-layer.com
 speedtest.global-layer.com.prod.hosts.ooklaserver.net
-speedtest.gohilight.com
-speedtest.gohilight.com.prod.hosts.ooklaserver.net
 speedtest.herza.cloud
 speedtest.hk.aixxycode.id
 speedtest.hk.chinamobile.com
@@ -728,7 +724,6 @@ speedtest.lcpud.net.prod.hosts.ooklaserver.net
 speedtest.ld7.fdcservers.net
 speedtest.lhr1.uk.as61049.net
 speedtest.lhr1.uk.as61049.net.prod.hosts.ooklaserver.net
-speedtest.lilypawdigital.net
 speedtest.lsnetworks.net
 speedtest.lsnetworks.net.prod.hosts.ooklaserver.net
 speedtest.massivemesh.com
@@ -877,8 +872,6 @@ speedtest.whizcomms.com.sg
 speedtest.whizcomms.com.sg.prod.hosts.ooklaserver.net
 speedtest.wwest.net
 speedtest.wwest.net.prod.hosts.ooklaserver.net
-speedtest.xcelx.net
-speedtest.xcelx.net.prod.hosts.ooklaserver.net
 speedtest.xsnews.nl
 speedtest.xsnews.nl.prod.hosts.ooklaserver.net
 speedtest.zentrointernet.com
@@ -1014,8 +1007,6 @@ spt-lon1.edgeuno.com
 spt-mia.edgeuno.com
 srv1297868.hstgr.cloud
 srv1297868.hstgr.cloud.prod.hosts.ooklaserver.net
-srv1297897.hstgr.cloud
-srv1297897.hstgr.cloud.prod.hosts.ooklaserver.net
 srv1297902.hstgr.cloud
 srv1297902.hstgr.cloud.prod.hosts.ooklaserver.net
 srv1298003.hstgr.cloud
@@ -1084,7 +1075,6 @@ txdllsspeedtest01.mybluepeak.net.prod.hosts.ooklaserver.net
 ty-bgp-speedtest.nearoute.io
 ty-bgp-speedtest.nearoute.io.prod.hosts.ooklaserver.net
 ty8.speedtest.gslnetworks.com
-ty8.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net
 tyo.speedtest.contabo.net
 tyo.st.spacecore.pro
 tyo.st.spacecore.pro.prod.hosts.ooklaserver.net
