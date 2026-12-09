@@ -187,6 +187,8 @@ lon.host.speedtest.net
 lon.host.speedtest.net.prod.hosts.ooklaserver.net
 lon.speedtest.clouvider.net
 lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net
+londres.speedtest.angolacables.co.ao
+londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net
 los-angeles-speedtest.reliablesite.net
 los-angeles-speedtest.reliablesite.net.prod.hosts.ooklaserver.net
 losangeles.ca.speedtest.frontier.com
@@ -471,8 +473,6 @@ speedtest-atl.conexonconnect.com.prod.hosts.ooklaserver.net
 speedtest-atl.melbicom.net
 speedtest-atlanta.ripplefiber.com
 speedtest-atlanta.ripplefiber.com.prod.hosts.ooklaserver.net
-speedtest-binghamton.greenlightnetworks.com
-speedtest-binghamton.greenlightnetworks.com.prod.hosts.ooklaserver.net
 speedtest-blh.us-west-02.lunavi.com
 speedtest-blh.us-west-02.lunavi.com.prod.hosts.ooklaserver.net
 speedtest-buffalo.greenlightnetworks.com
@@ -594,7 +594,6 @@ speedtest.603.sbaedge.net
 speedtest.603.sbaedge.net.prod.hosts.ooklaserver.net
 speedtest.absolutevalidation.com
 speedtest.absolutevalidation.com.prod.hosts.ooklaserver.net
-speedtest.accessfiber.net
 speedtest.advancedisp.com
 speedtest.advancedisp.com.prod.hosts.ooklaserver.net
 speedtest.ams.fdcservers.net
@@ -617,6 +616,7 @@ speedtest.as215296.net
 speedtest.as215296.net.prod.hosts.ooklaserver.net
 speedtest.as26370.net
 speedtest.as26370.net.prod.hosts.ooklaserver.net
+speedtest.ash.rolltide.network
 speedtest.asimonetworks.com
 speedtest.asimonetworks.com.prod.hosts.ooklaserver.net
 speedtest.atl.fdcservers.net
@@ -1066,6 +1066,7 @@ sunmobile.hkspeedtest.com.prod.hosts.ooklaserver.net
 suntechspeedtest.com
 suntechspeedtest.com.prod.hosts.ooklaserver.net
 sv-ookla.geolinks.com
+sv-ookla.geolinks.com.prod.hosts.ooklaserver.net
 syrny-speedtest-ookla-02.st.charter.com
 test.mycloudvps.net
 test.mycloudvps.net.prod.hosts.ooklaserver.net
