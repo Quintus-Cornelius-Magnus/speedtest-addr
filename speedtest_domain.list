@@ -24,10 +24,14 @@ ashbn-va.speedtest.shentel.net
 ashbn-va.speedtest.shentel.net.prod.hosts.ooklaserver.net
 ashburn.va.speedtest.frontier.com
 ashburn02.speedtest.windstream.net
+atl-speedtest.northstate.net
+atl-speedtest.northstate.net.prod.hosts.ooklaserver.net
 atl-speedtest.shifthosting.com
 atl-speedtest.shifthosting.com.prod.hosts.ooklaserver.net
 atl.speedtest.clouvider.net
 atl.speedtest.clouvider.net.prod.hosts.ooklaserver.net
+atl.speedtest.gslnetworks.com
+atl.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net
 atl.speedtest.pavlovmedia.net
 atl.speedtest.pavlovmedia.net.prod.hosts.ooklaserver.net
 atlanta02.speedtest.windstream.net
@@ -155,7 +159,6 @@ iperf.gakijken.nl
 iperf.gakijken.nl.prod.hosts.ooklaserver.net
 ipl3pt.fft.ops.eu.uu.net
 ixn.lon.uk.speedtest.faelix.net
-ixr01.ams.guwin.us
 jamestown.speedtest.windstream.net
 jp-nperf.verizon.net
 jp-nperf.verizon.net.prod.hosts.ooklaserver.net
@@ -187,8 +190,6 @@ lon.host.speedtest.net
 lon.host.speedtest.net.prod.hosts.ooklaserver.net
 lon.speedtest.clouvider.net
 lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net
-londres.speedtest.angolacables.co.ao
-londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net
 los-angeles-speedtest.reliablesite.net
 los-angeles-speedtest.reliablesite.net.prod.hosts.ooklaserver.net
 losangeles.ca.speedtest.frontier.com
@@ -254,6 +255,7 @@ ookla-in.mercuryfiber.com
 ookla-in.mercuryfiber.com.prod.hosts.ooklaserver.net
 ookla-ks.mercuryfiber.com
 ookla-ks.mercuryfiber.com.prod.hosts.ooklaserver.net
+ookla-lhr.as36231.net
 ookla-mia.gigsouth.com
 ookla-mia.gigsouth.com.prod.hosts.ooklaserver.net
 ookla-speedtest.hgconair.hgc.com.hk
@@ -473,6 +475,8 @@ speedtest-atl.conexonconnect.com.prod.hosts.ooklaserver.net
 speedtest-atl.melbicom.net
 speedtest-atlanta.ripplefiber.com
 speedtest-atlanta.ripplefiber.com.prod.hosts.ooklaserver.net
+speedtest-binghamton.greenlightnetworks.com
+speedtest-binghamton.greenlightnetworks.com.prod.hosts.ooklaserver.net
 speedtest-blh.us-west-02.lunavi.com
 speedtest-blh.us-west-02.lunavi.com.prod.hosts.ooklaserver.net
 speedtest-buffalo.greenlightnetworks.com
@@ -694,8 +698,6 @@ speedtest.frantic.link.prod.hosts.ooklaserver.net
 speedtest.gilarivertel.com
 speedtest.global-layer.com
 speedtest.global-layer.com.prod.hosts.ooklaserver.net
-speedtest.gohilight.com
-speedtest.gohilight.com.prod.hosts.ooklaserver.net
 speedtest.herza.cloud
 speedtest.hk.aixxycode.id
 speedtest.hk.chinamobile.com
@@ -1039,6 +1041,8 @@ st0.dal.tularosa.net.prod.hosts.ooklaserver.net
 st01.fynncloud.net
 st01.fynncloud.net.prod.hosts.ooklaserver.net
 st02.mtnsat.net
+st1.cfhcable.net
+st1.cfhcable.net.prod.hosts.ooklaserver.net
 st1.hunterfiber.com
 st1.hunterfiber.com.prod.hosts.ooklaserver.net
 st1.tzulo.com
@@ -1088,7 +1092,6 @@ txdllsspeedtest01.mybluepeak.net
 txdllsspeedtest01.mybluepeak.net.prod.hosts.ooklaserver.net
 ty-bgp-speedtest.nearoute.io
 ty-bgp-speedtest.nearoute.io.prod.hosts.ooklaserver.net
-ty8.speedtest.gslnetworks.com
 tyo.speedtest.contabo.net
 tyo.st.spacecore.pro
 tyo.st.spacecore.pro.prod.hosts.ooklaserver.net
