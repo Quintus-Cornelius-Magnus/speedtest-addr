@@ -159,6 +159,7 @@ iperf.gakijken.nl
 iperf.gakijken.nl.prod.hosts.ooklaserver.net
 ipl3pt.fft.ops.eu.uu.net
 ixn.lon.uk.speedtest.faelix.net
+ixr01.ams.guwin.us
 jamestown.speedtest.windstream.net
 jp-nperf.verizon.net
 jp-nperf.verizon.net.prod.hosts.ooklaserver.net
@@ -325,6 +326,7 @@ phl01.screenshot.download
 phl01.screenshot.download.prod.hosts.ooklaserver.net
 phlph0001speedtestserver02.wiline.com
 phlph0001speedtestserver02.wiline.com.prod.hosts.ooklaserver.net
+phmazook.speedtest.sbcglobal.net
 phoenix.speedtest.centurylink.net
 phoenix1.cabospeed.com
 phoenixim-speedtest.commnetbroadband.com
@@ -384,6 +386,7 @@ sig-speedtest.moratelindo.io.prod.hosts.ooklaserver.net
 sin.speedtest.contabo.net
 sosimhk.datapath.three.com.hk
 sp-chi-01.ezeefiber.net
+sp-chi-01.ezeefiber.net.prod.hosts.ooklaserver.net
 sp-datb-01.ezeefiber.net
 sp-por1-01.ezeefiber.net
 sp-sea-01.ezeefiber.net
@@ -435,8 +438,6 @@ speed06.gonetspeed.com
 speed06.gonetspeed.com.prod.hosts.ooklaserver.net
 speed07.gonetspeed.com
 speed07.gonetspeed.com.prod.hosts.ooklaserver.net
-speed08.gonetspeed.com
-speed08.gonetspeed.com.prod.hosts.ooklaserver.net
 speed09.gonetspeed.com
 speed09.gonetspeed.com.prod.hosts.ooklaserver.net
 speed1.airtek.com.ve
@@ -598,6 +599,7 @@ speedtest.603.sbaedge.net
 speedtest.603.sbaedge.net.prod.hosts.ooklaserver.net
 speedtest.absolutevalidation.com
 speedtest.absolutevalidation.com.prod.hosts.ooklaserver.net
+speedtest.accessfiber.net
 speedtest.advancedisp.com
 speedtest.advancedisp.com.prod.hosts.ooklaserver.net
 speedtest.ams.fdcservers.net
@@ -737,6 +739,7 @@ speedtest.lcpud.net.prod.hosts.ooklaserver.net
 speedtest.ld7.fdcservers.net
 speedtest.lhr1.uk.as61049.net
 speedtest.lhr1.uk.as61049.net.prod.hosts.ooklaserver.net
+speedtest.lsan.ca.ogital.ai
 speedtest.lsnetworks.net
 speedtest.lsnetworks.net.prod.hosts.ooklaserver.net
 speedtest.massivemesh.com
