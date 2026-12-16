@@ -192,7 +192,6 @@ lon.host.speedtest.net.prod.hosts.ooklaserver.net
 lon.speedtest.clouvider.net
 lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net
 londres.speedtest.angolacables.co.ao
-londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net
 los-angeles-speedtest.reliablesite.net
 los-angeles-speedtest.reliablesite.net.prod.hosts.ooklaserver.net
 losangeles.ca.speedtest.frontier.com
@@ -439,7 +438,6 @@ speed06.gonetspeed.com.prod.hosts.ooklaserver.net
 speed07.gonetspeed.com
 speed07.gonetspeed.com.prod.hosts.ooklaserver.net
 speed08.gonetspeed.com
-speed08.gonetspeed.com.prod.hosts.ooklaserver.net
 speed09.gonetspeed.com
 speed09.gonetspeed.com.prod.hosts.ooklaserver.net
 speed1.airtek.com.ve
@@ -641,8 +639,6 @@ speedtest.bnsdfw.com.prod.hosts.ooklaserver.net
 speedtest.brightstar.cloud
 speedtest.brightstar.cloud.prod.hosts.ooklaserver.net
 speedtest.brsk.co.uk
-speedtest.cadence.net.uk
-speedtest.cadence.net.uk.prod.hosts.ooklaserver.net
 speedtest.cerberusnetworks.co.uk
 speedtest.cerberusnetworks.co.uk.prod.hosts.ooklaserver.net
 speedtest.cet.com
@@ -761,7 +757,6 @@ speedtest.miam.fl.wtsky.net.prod.hosts.ooklaserver.net
 speedtest.minneapolis.intrepidfiber.com
 speedtest.miriquidi-net.works
 speedtest.miriquidi-net.works.prod.hosts.ooklaserver.net
-speedtest.moklav.co.jp
 speedtest.mtc4me.com
 speedtest.mtc4me.com.prod.hosts.ooklaserver.net
 speedtest.multicablehn.com
