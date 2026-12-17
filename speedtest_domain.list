@@ -191,7 +191,6 @@ lon.host.speedtest.net
 lon.host.speedtest.net.prod.hosts.ooklaserver.net
 lon.speedtest.clouvider.net
 lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net
-londres.speedtest.angolacables.co.ao
 los-angeles-speedtest.reliablesite.net
 los-angeles-speedtest.reliablesite.net.prod.hosts.ooklaserver.net
 losangeles.ca.speedtest.frontier.com
@@ -239,6 +238,7 @@ nyc.speedtest.clouvider.net.prod.hosts.ooklaserver.net
 nyc.speedtest.flavius.cloud
 nyc.speedtest.flavius.cloud.prod.hosts.ooklaserver.net
 nyc1-speedtest.webnx.com
+nycny-speedtest-ookla-01.st.charter.com
 oak-speedtest.otelco.com
 oak-speedtest.otelco.com.prod.hosts.ooklaserver.net
 omaha.speedtest.centurylink.net
@@ -438,6 +438,7 @@ speed06.gonetspeed.com.prod.hosts.ooklaserver.net
 speed07.gonetspeed.com
 speed07.gonetspeed.com.prod.hosts.ooklaserver.net
 speed08.gonetspeed.com
+speed08.gonetspeed.com.prod.hosts.ooklaserver.net
 speed09.gonetspeed.com
 speed09.gonetspeed.com.prod.hosts.ooklaserver.net
 speed1.airtek.com.ve
@@ -837,6 +838,8 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
+speedtest.thn.uk.syntura.io
+speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
@@ -871,7 +874,6 @@ speedtest.versonetworks.net
 speedtest.virtical.cloud
 speedtest.vistabeam.com
 speedtest.vistabeam.com.prod.hosts.ooklaserver.net
-speedtest.voip-unlimited.net
 speedtest.vsh.indent.io
 speedtest.vsh.indent.io.prod.hosts.ooklaserver.net
 speedtest.w-net.us
