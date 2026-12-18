@@ -297,6 +297,7 @@ ookla.ncwcom.com
 ookla.ncwcom.com.prod.hosts.ooklaserver.net
 ookla.opticaltel.com
 ookla.opticaltel.com.prod.hosts.ooklaserver.net
+ookla.scaleblade.com
 ookla.speedtest.freethought-internet.co.uk
 ookla.speedtest.freethought-internet.co.uk.prod.hosts.ooklaserver.net
 ookla.spknwa.ardentnetworks.net
@@ -386,6 +387,8 @@ sin.speedtest.contabo.net
 sosimhk.datapath.three.com.hk
 sp-chi-01.ezeefiber.net
 sp-chi-01.ezeefiber.net.prod.hosts.ooklaserver.net
+sp-datb-01.ezeefiber.net
+sp-datb-01.ezeefiber.net.prod.hosts.ooklaserver.net
 sp-por1-01.ezeefiber.net
 sp-sea-01.ezeefiber.net
 sp-sea-01.ezeefiber.net.prod.hosts.ooklaserver.net
@@ -644,6 +647,8 @@ speedtest.cerberusnetworks.co.uk
 speedtest.cerberusnetworks.co.uk.prod.hosts.ooklaserver.net
 speedtest.cet.com
 speedtest.cet.com.prod.hosts.ooklaserver.net
+speedtest.chi.sharktech.net
+speedtest.chi.sharktech.net.prod.hosts.ooklaserver.net
 speedtest.chi1.nitelusa.net
 speedtest.chi1.nitelusa.net.prod.hosts.ooklaserver.net
 speedtest.chicago.xiber.net
@@ -667,6 +672,8 @@ speedtest.ddps.jp
 speedtest.ddps.jp.prod.hosts.ooklaserver.net
 speedtest.de.senko.network
 speedtest.den.fdcservers.net
+speedtest.den.sharktech.net
+speedtest.den.sharktech.net.prod.hosts.ooklaserver.net
 speedtest.den1.nitelusa.net
 speedtest.den1.nitelusa.net.prod.hosts.ooklaserver.net
 speedtest.denver.intrepidfiber.com
@@ -909,6 +916,7 @@ speedtest01.srv.phnxaz.alticeusa.net
 speedtest01.srv.phnxaz.alticeusa.net.prod.hosts.ooklaserver.net
 speedtest01.srv.snjsca.alticeusa.net
 speedtest01.srv.snjsca.alticeusa.net.prod.hosts.ooklaserver.net
+speedtest01.wowrack.com
 speedtest02a.web.zen.net.uk
 speedtest02a.web.zen.net.uk.prod.hosts.ooklaserver.net
 speedtest03.bluestreamfiber.net
