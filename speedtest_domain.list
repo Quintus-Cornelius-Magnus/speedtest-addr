@@ -172,6 +172,7 @@ kscy.speedtest.fastwyre.com
 kscy.speedtest.fastwyre.com.prod.hosts.ooklaserver.net
 ksczks-speedtest-ookla-01.st.charter.com
 la-ookla.geolinks.com
+la-ookla.geolinks.com.prod.hosts.ooklaserver.net
 la.speedtest.clouvider.net
 la.speedtest.clouvider.net.prod.hosts.ooklaserver.net
 la02.speedtest.windstream.net
@@ -197,6 +198,7 @@ losangeles.ca.speedtest.frontier.com
 lsanca-speedtest-ookla-02.st.charter.com
 lsv11-speedtest01.as15108.com
 lv-ookla.geolinks.com
+lv-ookla.geolinks.com.prod.hosts.ooklaserver.net
 m1speedtest1.m1net.com.sg
 mci-1.speedtest.ozarksgo.net
 mci-1.speedtest.ozarksgo.net.prod.hosts.ooklaserver.net
@@ -327,6 +329,7 @@ phl01.screenshot.download
 phl01.screenshot.download.prod.hosts.ooklaserver.net
 phlph0001speedtestserver02.wiline.com
 phlph0001speedtestserver02.wiline.com.prod.hosts.ooklaserver.net
+phmazook.speedtest.sbcglobal.net
 phoenix.speedtest.centurylink.net
 phoenix1.cabospeed.com
 phoenixim-speedtest.commnetbroadband.com
@@ -668,8 +671,6 @@ speedtest.dal1.nitelusa.net.prod.hosts.ooklaserver.net
 speedtest.dallas.xiber.net
 speedtest.dccn.net
 speedtest.dccn.net.prod.hosts.ooklaserver.net
-speedtest.ddps.jp
-speedtest.ddps.jp.prod.hosts.ooklaserver.net
 speedtest.de.senko.network
 speedtest.den.fdcservers.net
 speedtest.den.sharktech.net
@@ -765,11 +766,13 @@ speedtest.miam.fl.wtsky.net.prod.hosts.ooklaserver.net
 speedtest.minneapolis.intrepidfiber.com
 speedtest.miriquidi-net.works
 speedtest.miriquidi-net.works.prod.hosts.ooklaserver.net
+speedtest.moklav.co.jp
 speedtest.mtc4me.com
 speedtest.mtc4me.com.prod.hosts.ooklaserver.net
 speedtest.multicablehn.com
 speedtest.multicablehn.com.prod.hosts.ooklaserver.net
 speedtest.myrepublic.com.sg
+speedtest.nerdpol.online
 speedtest.netcalibre.net
 speedtest.netcalibre.net.prod.hosts.ooklaserver.net
 speedtest.netone.nl
@@ -881,6 +884,7 @@ speedtest.versonetworks.net
 speedtest.virtical.cloud
 speedtest.vistabeam.com
 speedtest.vistabeam.com.prod.hosts.ooklaserver.net
+speedtest.voip-unlimited.net
 speedtest.vsh.indent.io
 speedtest.vsh.indent.io.prod.hosts.ooklaserver.net
 speedtest.w-net.us
