@@ -424,7 +424,6 @@ speed-fra.laudat.org.prod.hosts.ooklaserver.net
 speed-test.ukservers.com
 speed-test.ukservers.com.prod.hosts.ooklaserver.net
 speed.coe.ad.jp
-speed.coe.ad.jp.prod.hosts.ooklaserver.net
 speed.golddata.net
 speed.golddata.net.prod.hosts.ooklaserver.net
 speed.haefeleconnect.com
@@ -432,6 +431,7 @@ speed.hcmed.org
 speed.hcmed.org.prod.hosts.ooklaserver.net
 speed.kansas.smishcraft.com
 speed.open.ad.jp
+speed.open.ad.jp.prod.hosts.ooklaserver.net
 speed.tritan-bb.net
 speed.tritan-bb.net.prod.hosts.ooklaserver.net
 speed.udx.icscoe.jp
@@ -762,7 +762,6 @@ speedtest.miam.fl.wtsky.net.prod.hosts.ooklaserver.net
 speedtest.minneapolis.intrepidfiber.com
 speedtest.miriquidi-net.works
 speedtest.miriquidi-net.works.prod.hosts.ooklaserver.net
-speedtest.moklav.co.jp
 speedtest.mtc4me.com
 speedtest.mtc4me.com.prod.hosts.ooklaserver.net
 speedtest.multicablehn.com
@@ -844,6 +843,8 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
+speedtest.thn.uk.syntura.io
+speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
@@ -863,8 +864,6 @@ speedtest.us-at.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-ch.kamatera.com
 speedtest.us-ch.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-la.kamatera.com
-speedtest.us-mi2.kamatera.com
-speedtest.us-mi2.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-se.kamatera.com
 speedtest.us-se.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-tx.kamatera.com
