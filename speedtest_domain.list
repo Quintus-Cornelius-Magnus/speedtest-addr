@@ -168,8 +168,6 @@ kami.smartone.com.prod.hosts.ooklaserver.net
 kansascity1.cabospeed.com
 kc.speedtest.rustbanned.net
 ksc11-speedtest01.as15108.com
-kscy.speedtest.fastwyre.com
-kscy.speedtest.fastwyre.com.prod.hosts.ooklaserver.net
 ksczks-speedtest-ookla-01.st.charter.com
 la-ookla.geolinks.com
 la-ookla.geolinks.com.prod.hosts.ooklaserver.net
@@ -192,6 +190,8 @@ lon.host.speedtest.net
 lon.host.speedtest.net.prod.hosts.ooklaserver.net
 lon.speedtest.clouvider.net
 lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net
+londres.speedtest.angolacables.co.ao
+londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net
 los-angeles-speedtest.reliablesite.net
 los-angeles-speedtest.reliablesite.net.prod.hosts.ooklaserver.net
 losangeles.ca.speedtest.frontier.com
@@ -199,6 +199,7 @@ lsanca-speedtest-ookla-02.st.charter.com
 lsv11-speedtest01.as15108.com
 lv-ookla.geolinks.com
 lv-ookla.geolinks.com.prod.hosts.ooklaserver.net
+lv2nvook.speedtest.sbcglobal.net
 m1speedtest1.m1net.com.sg
 mci-1.speedtest.ozarksgo.net
 mci-1.speedtest.ozarksgo.net.prod.hosts.ooklaserver.net
@@ -329,6 +330,7 @@ phl01.screenshot.download
 phl01.screenshot.download.prod.hosts.ooklaserver.net
 phlph0001speedtestserver02.wiline.com
 phlph0001speedtestserver02.wiline.com.prod.hosts.ooklaserver.net
+phmazook.speedtest.sbcglobal.net
 phoenix.speedtest.centurylink.net
 phoenix1.cabospeed.com
 phoenixim-speedtest.commnetbroadband.com
@@ -430,8 +432,6 @@ speed.haefeleconnect.com
 speed.hcmed.org
 speed.hcmed.org.prod.hosts.ooklaserver.net
 speed.kansas.smishcraft.com
-speed.open.ad.jp
-speed.open.ad.jp.prod.hosts.ooklaserver.net
 speed.tritan-bb.net
 speed.tritan-bb.net.prod.hosts.ooklaserver.net
 speed.udx.icscoe.jp
@@ -578,13 +578,12 @@ speedtest-sg.napinfo.co.id
 speedtest-sg.napinfo.co.id.prod.hosts.ooklaserver.net
 speedtest-sg1.simba.sg
 speedtest-sin.melbicom.net
-speedtest-sjc.sectrify.com
-speedtest-sjc.sectrify.com.prod.hosts.ooklaserver.net
 speedtest-srv-a.homeworks.org
 speedtest-srv-a.homeworks.org.prod.hosts.ooklaserver.net
 speedtest-syr.northland.net
 speedtest-syr.northland.net.prod.hosts.ooklaserver.net
 speedtest-tac1.gigabitnow.com
+speedtest-tac1.gigabitnow.com.prod.hosts.ooklaserver.net
 speedtest-thn.uk.airbytes.network
 speedtest-utc.northland.net
 speedtest-utc.northland.net.prod.hosts.ooklaserver.net
@@ -843,8 +842,6 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
-speedtest.thn.uk.syntura.io
-speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
