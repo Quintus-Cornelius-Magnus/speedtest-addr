@@ -168,6 +168,8 @@ kami.smartone.com.prod.hosts.ooklaserver.net
 kansascity1.cabospeed.com
 kc.speedtest.rustbanned.net
 ksc11-speedtest01.as15108.com
+kscy.speedtest.fastwyre.com
+kscy.speedtest.fastwyre.com.prod.hosts.ooklaserver.net
 ksczks-speedtest-ookla-01.st.charter.com
 la-ookla.geolinks.com
 la-ookla.geolinks.com.prod.hosts.ooklaserver.net
@@ -190,8 +192,6 @@ lon.host.speedtest.net
 lon.host.speedtest.net.prod.hosts.ooklaserver.net
 lon.speedtest.clouvider.net
 lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net
-londres.speedtest.angolacables.co.ao
-londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net
 los-angeles-speedtest.reliablesite.net
 los-angeles-speedtest.reliablesite.net.prod.hosts.ooklaserver.net
 losangeles.ca.speedtest.frontier.com
@@ -200,6 +200,7 @@ lsv11-speedtest01.as15108.com
 lv-ookla.geolinks.com
 lv-ookla.geolinks.com.prod.hosts.ooklaserver.net
 lv2nvook.speedtest.sbcglobal.net
+lv2nvook.speedtest.sbcglobal.net.prod.hosts.ooklaserver.net
 m1speedtest1.m1net.com.sg
 mci-1.speedtest.ozarksgo.net
 mci-1.speedtest.ozarksgo.net.prod.hosts.ooklaserver.net
@@ -330,7 +331,6 @@ phl01.screenshot.download
 phl01.screenshot.download.prod.hosts.ooklaserver.net
 phlph0001speedtestserver02.wiline.com
 phlph0001speedtestserver02.wiline.com.prod.hosts.ooklaserver.net
-phmazook.speedtest.sbcglobal.net
 phoenix.speedtest.centurylink.net
 phoenix1.cabospeed.com
 phoenixim-speedtest.commnetbroadband.com
@@ -426,6 +426,7 @@ speed-fra.laudat.org.prod.hosts.ooklaserver.net
 speed-test.ukservers.com
 speed-test.ukservers.com.prod.hosts.ooklaserver.net
 speed.coe.ad.jp
+speed.coe.ad.jp.prod.hosts.ooklaserver.net
 speed.golddata.net
 speed.golddata.net.prod.hosts.ooklaserver.net
 speed.haefeleconnect.com
@@ -756,8 +757,6 @@ speedtest.mereofiber.com
 speedtest.mhcable.com
 speedtest.mhcable.com.prod.hosts.ooklaserver.net
 speedtest.mia.fdcservers.net
-speedtest.miam.fl.wtsky.net
-speedtest.miam.fl.wtsky.net.prod.hosts.ooklaserver.net
 speedtest.minneapolis.intrepidfiber.com
 speedtest.miriquidi-net.works
 speedtest.miriquidi-net.works.prod.hosts.ooklaserver.net
@@ -804,6 +803,8 @@ speedtest.pilotfiber.com
 speedtest.pilotfiber.com.prod.hosts.ooklaserver.net
 speedtest.pingless.com
 speedtest.pocketinet.com
+speedtest.poohslab.xyz
+speedtest.poohslab.xyz.prod.hosts.ooklaserver.net
 speedtest.rackoona.com
 speedtest.resoundnetworks.com
 speedtest.resoundnetworks.com.prod.hosts.ooklaserver.net
@@ -842,6 +843,8 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
+speedtest.thn.uk.syntura.io
+speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
@@ -861,6 +864,8 @@ speedtest.us-at.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-ch.kamatera.com
 speedtest.us-ch.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-la.kamatera.com
+speedtest.us-mi2.kamatera.com
+speedtest.us-mi2.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-se.kamatera.com
 speedtest.us-se.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-tx.kamatera.com
@@ -1043,8 +1048,6 @@ st.thw.rocket-fibre.co.uk
 st.thw.rocket-fibre.co.uk.prod.hosts.ooklaserver.net
 st0.dal.tularosa.net
 st0.dal.tularosa.net.prod.hosts.ooklaserver.net
-st01.fynncloud.net
-st01.fynncloud.net.prod.hosts.ooklaserver.net
 st02.mtnsat.net
 st1.cfhcable.net
 st1.cfhcable.net.prod.hosts.ooklaserver.net
