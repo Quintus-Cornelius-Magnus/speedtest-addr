@@ -168,8 +168,6 @@ kami.smartone.com.prod.hosts.ooklaserver.net
 kansascity1.cabospeed.com
 kc.speedtest.rustbanned.net
 ksc11-speedtest01.as15108.com
-kscy.speedtest.fastwyre.com
-kscy.speedtest.fastwyre.com.prod.hosts.ooklaserver.net
 ksczks-speedtest-ookla-01.st.charter.com
 la-ookla.geolinks.com
 la-ookla.geolinks.com.prod.hosts.ooklaserver.net
@@ -425,8 +423,6 @@ speed-fra.laudat.org
 speed-fra.laudat.org.prod.hosts.ooklaserver.net
 speed-test.ukservers.com
 speed-test.ukservers.com.prod.hosts.ooklaserver.net
-speed.coe.ad.jp
-speed.coe.ad.jp.prod.hosts.ooklaserver.net
 speed.golddata.net
 speed.golddata.net.prod.hosts.ooklaserver.net
 speed.haefeleconnect.com
@@ -703,6 +699,7 @@ speedtest.frantic.link.prod.hosts.ooklaserver.net
 speedtest.gilarivertel.com
 speedtest.global-layer.com
 speedtest.global-layer.com.prod.hosts.ooklaserver.net
+speedtest.gohilight.com
 speedtest.herza.cloud
 speedtest.hk.aixxycode.id
 speedtest.hk.chinamobile.com
@@ -843,8 +840,6 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
-speedtest.thn.uk.syntura.io
-speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
@@ -876,7 +871,6 @@ speedtest.usinternet.com.prod.hosts.ooklaserver.net
 speedtest.velocitywa.com
 speedtest.velocitywa.com.prod.hosts.ooklaserver.net
 speedtest.versonetworks.net
-speedtest.virtical.cloud
 speedtest.vistabeam.com
 speedtest.vistabeam.com.prod.hosts.ooklaserver.net
 speedtest.voip-unlimited.net
@@ -984,6 +978,8 @@ speedtest2.pacificinternet.com
 speedtest2.pacificinternet.com.prod.hosts.ooklaserver.net
 speedtest2.phx.1gservers.com
 speedtest2.phx.1gservers.com.prod.hosts.ooklaserver.net
+speedtest2.poohslab.xyz
+speedtest2.poohslab.xyz.prod.hosts.ooklaserver.net
 speedtest2.telin.sg
 speedtest2.telin.sg.prod.hosts.ooklaserver.net
 speedtest21.hkbn.net
