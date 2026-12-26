@@ -228,8 +228,6 @@ nkf-ams.speedtest.royalehosting.net
 nkf-ams.speedtest.royalehosting.net.prod.hosts.ooklaserver.net
 nl.blackhost.network
 nl.blackhost.network.prod.hosts.ooklaserver.net
-nl.itdatatelecom.ro
-nl.itdatatelecom.ro.prod.hosts.ooklaserver.net
 ny.st.spacecore.pro
 ny.st.spacecore.pro.prod.hosts.ooklaserver.net
 ny2.speedtest.gslnetworks.com
@@ -283,8 +281,6 @@ ookla.hk2.as6453.net
 ookla.hk2.as6453.net.prod.hosts.ooklaserver.net
 ookla.idnet.net
 ookla.idnet.net.prod.hosts.ooklaserver.net
-ookla.intracex.de
-ookla.intracex.de.prod.hosts.ooklaserver.net
 ookla.la.ca.sharktech.net
 ookla.la.ca.sharktech.net.prod.hosts.ooklaserver.net
 ookla.ldn.as6453.net
@@ -328,7 +324,6 @@ phl01.screenshot.download
 phl01.screenshot.download.prod.hosts.ooklaserver.net
 phlph0001speedtestserver02.wiline.com
 phlph0001speedtestserver02.wiline.com.prod.hosts.ooklaserver.net
-phmazook.speedtest.sbcglobal.net
 phoenix.speedtest.centurylink.net
 phoenix1.cabospeed.com
 phoenixim-speedtest.commnetbroadband.com
@@ -408,6 +403,7 @@ sp1.campanaworks.com
 sp1.campanaworks.com.prod.hosts.ooklaserver.net
 sp1.jump.net.uk
 sp1.jump.net.uk.prod.hosts.ooklaserver.net
+sp1.npbnl.net
 spd-phnhazva.wyyerd.io
 spd01-monr-ca.gigglefiber.com
 spd01-monr-ca.gigglefiber.com.prod.hosts.ooklaserver.net
@@ -456,6 +452,7 @@ speedlon.hyperoptic.com
 speedmn.gatewayfiber.net
 speedmn.gatewayfiber.net.prod.hosts.ooklaserver.net
 speednld.phoenixnap.com
+speednld.phoenixnap.com.prod.hosts.ooklaserver.net
 speedsg.genznet.id
 speedsin.phoenixnap.com
 speedsin.phoenixnap.com.prod.hosts.ooklaserver.net
@@ -476,6 +473,8 @@ speedtest-atl.conexonconnect.com.prod.hosts.ooklaserver.net
 speedtest-atl.melbicom.net
 speedtest-atlanta.ripplefiber.com
 speedtest-atlanta.ripplefiber.com.prod.hosts.ooklaserver.net
+speedtest-binghamton.greenlightnetworks.com
+speedtest-binghamton.greenlightnetworks.com.prod.hosts.ooklaserver.net
 speedtest-blh.us-west-02.lunavi.com
 speedtest-blh.us-west-02.lunavi.com.prod.hosts.ooklaserver.net
 speedtest-buffalo.greenlightnetworks.com
@@ -550,6 +549,8 @@ speedtest-rd-1.zoominternet.net
 speedtest-rd-1.zoominternet.net.prod.hosts.ooklaserver.net
 speedtest-rochester.greenlightnetworks.com
 speedtest-rochester.greenlightnetworks.com.prod.hosts.ooklaserver.net
+speedtest-salm.hunterfiber.com
+speedtest-salm.hunterfiber.com.prod.hosts.ooklaserver.net
 speedtest-seattle.ripplefiber.com
 speedtest-seattle.ripplefiber.com.prod.hosts.ooklaserver.net
 speedtest-server-ash.starry.com
@@ -693,6 +694,7 @@ speedtest.frantic.link.prod.hosts.ooklaserver.net
 speedtest.gilarivertel.com
 speedtest.global-layer.com
 speedtest.global-layer.com.prod.hosts.ooklaserver.net
+speedtest.gohilight.com
 speedtest.herza.cloud
 speedtest.hk.aixxycode.id
 speedtest.hk.chinamobile.com
@@ -853,6 +855,7 @@ speedtest.us-ch.kamatera.com
 speedtest.us-ch.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-la.kamatera.com
 speedtest.us-mi2.kamatera.com
+speedtest.us-mi2.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-se.kamatera.com
 speedtest.us-se.kamatera.com.prod.hosts.ooklaserver.net
 speedtest.us-tx.kamatera.com
@@ -977,7 +980,6 @@ speedtest2.telin.sg
 speedtest2.telin.sg.prod.hosts.ooklaserver.net
 speedtest21.hkbn.net
 speedtest21.hkbn.net.prod.hosts.ooklaserver.net
-speedtest3.dacor.de
 speedtest9200.sea.acsalaska.net
 speedtestatl.gethotwired.com
 speedtestatl.gethotwired.com.prod.hosts.ooklaserver.net
