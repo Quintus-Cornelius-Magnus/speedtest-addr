@@ -59,7 +59,6 @@ chi-speedtest.shifthosting.com.prod.hosts.ooklaserver.net
 chi.speedtest.clouvider.net
 chi.speedtest.clouvider.net.prod.hosts.ooklaserver.net
 chicago.il.speedtest.frontier.com
-chicago.speedtest.brightspeed.com
 chicago02.speedtest.windstream.net
 chicago1.cabospeed.com
 chich0003ooklaspeedtestserver01.wiline.com
@@ -612,11 +611,11 @@ speedtest.archtopfiber.com
 speedtest.archtopfiber.com.prod.hosts.ooklaserver.net
 speedtest.as212683.net
 speedtest.as212683.net.prod.hosts.ooklaserver.net
-speedtest.as215296.net
-speedtest.as215296.net.prod.hosts.ooklaserver.net
 speedtest.as26370.net
 speedtest.as26370.net.prod.hosts.ooklaserver.net
 speedtest.ash.rolltide.network
+speedtest.asimonetworks.com
+speedtest.asimonetworks.com.prod.hosts.ooklaserver.net
 speedtest.atl.fdcservers.net
 speedtest.atl.hivelocity.net
 speedtest.atl.hivelocity.net.prod.hosts.ooklaserver.net
@@ -758,6 +757,8 @@ speedtest.multicablehn.com
 speedtest.multicablehn.com.prod.hosts.ooklaserver.net
 speedtest.myrepublic.com.sg
 speedtest.nerdpol.online
+speedtest.net253.net
+speedtest.net253.net.prod.hosts.ooklaserver.net
 speedtest.netcalibre.net
 speedtest.netcalibre.net.prod.hosts.ooklaserver.net
 speedtest.netone.nl
@@ -835,8 +836,6 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
-speedtest.thn.uk.syntura.io
-speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
@@ -1041,8 +1040,6 @@ st.thw.rocket-fibre.co.uk
 st.thw.rocket-fibre.co.uk.prod.hosts.ooklaserver.net
 st0.dal.tularosa.net
 st0.dal.tularosa.net.prod.hosts.ooklaserver.net
-st01.fynncloud.net
-st01.fynncloud.net.prod.hosts.ooklaserver.net
 st02.mtnsat.net
 st1.cfhcable.net
 st1.cfhcable.net.prod.hosts.ooklaserver.net
