@@ -59,6 +59,7 @@ chi-speedtest.shifthosting.com.prod.hosts.ooklaserver.net
 chi.speedtest.clouvider.net
 chi.speedtest.clouvider.net.prod.hosts.ooklaserver.net
 chicago.il.speedtest.frontier.com
+chicago.speedtest.brightspeed.com
 chicago02.speedtest.windstream.net
 chicago1.cabospeed.com
 chich0003ooklaspeedtestserver01.wiline.com
@@ -268,8 +269,6 @@ ookla.alyrica.net
 ookla.alyrica.net.prod.hosts.ooklaserver.net
 ookla.ams.atharva.co.id
 ookla.ams.atharva.co.id.prod.hosts.ooklaserver.net
-ookla.ct8.as6453.net
-ookla.ct8.as6453.net.prod.hosts.ooklaserver.net
 ookla.delhitel.net
 ookla.delhitel.net.prod.hosts.ooklaserver.net
 ookla.dt8.as6453.net
@@ -326,7 +325,6 @@ phl01.screenshot.download
 phl01.screenshot.download.prod.hosts.ooklaserver.net
 phlph0001speedtestserver02.wiline.com
 phlph0001speedtestserver02.wiline.com.prod.hosts.ooklaserver.net
-phmazook.speedtest.sbcglobal.net
 phoenix.speedtest.centurylink.net
 phoenix1.cabospeed.com
 phoenixim-speedtest.commnetbroadband.com
@@ -611,6 +609,8 @@ speedtest.archtopfiber.com
 speedtest.archtopfiber.com.prod.hosts.ooklaserver.net
 speedtest.as212683.net
 speedtest.as212683.net.prod.hosts.ooklaserver.net
+speedtest.as215296.net
+speedtest.as215296.net.prod.hosts.ooklaserver.net
 speedtest.as26370.net
 speedtest.as26370.net.prod.hosts.ooklaserver.net
 speedtest.ash.rolltide.network
@@ -991,7 +991,6 @@ speedtestdfw.gethotwired.com.prod.hosts.ooklaserver.net
 speedtesthkg.fpt.vn
 speedtesthkg.fpt.vn.prod.hosts.ooklaserver.net
 speedtestla.gethotwired.com
-speedtestla.gethotwired.com.prod.hosts.ooklaserver.net
 speedtestldn.grainconnect.com
 speedtestldn.grainconnect.com.prod.hosts.ooklaserver.net
 speedtestlon.orbital.net
