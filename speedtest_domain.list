@@ -423,6 +423,8 @@ speed.haefeleconnect.com
 speed.hcmed.org
 speed.hcmed.org.prod.hosts.ooklaserver.net
 speed.kansas.smishcraft.com
+speed.tritan-bb.net
+speed.tritan-bb.net.prod.hosts.ooklaserver.net
 speed.udx.icscoe.jp
 speed.uk.lon.m247.ro
 speed.uk.lon.m247.ro.prod.hosts.ooklaserver.net
@@ -836,6 +838,8 @@ speedtest.summithq.com.prod.hosts.ooklaserver.net
 speedtest.surfshark.com
 speedtest.thn.lon.network.as201838.net
 speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net
+speedtest.thn.uk.syntura.io
+speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net
 speedtest.three.com.hk
 speedtest.tier2squared.com
 speedtest.tier2squared.com.prod.hosts.ooklaserver.net
@@ -991,6 +995,7 @@ speedtestdfw.gethotwired.com.prod.hosts.ooklaserver.net
 speedtesthkg.fpt.vn
 speedtesthkg.fpt.vn.prod.hosts.ooklaserver.net
 speedtestla.gethotwired.com
+speedtestla.gethotwired.com.prod.hosts.ooklaserver.net
 speedtestldn.grainconnect.com
 speedtestldn.grainconnect.com.prod.hosts.ooklaserver.net
 speedtestlon.orbital.net
